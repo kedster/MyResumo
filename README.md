@@ -46,7 +46,6 @@ The user dashboard provides an overview of all your resumes, including ATS score
 ### Resume Optimization
 The resume optimization page analyzes your resume against job descriptions, providing detailed feedback on missing keywords, skills, and suggestions for improvement.
 
-<img src="https://github.com/AnalyticAce/MyResumo/blob/main/.github/assets/optimized1.png" alt="Resume Optimization"/>
 
 <img src="https://github.com/AnalyticAce/MyResumo/blob/main/.github/assets/optimized2.png" alt="Resume Optimization"/>
 
@@ -55,14 +54,10 @@ The intuitive resume creation interface allows you to build professional resumes
 
 <img src="https://github.com/AnalyticAce/MyResumo/blob/main/.github/assets/creation.png" alt="Resume Creation"/>
 
-<img src="https://github.com/AnalyticAce/MyResumo/blob/main/.github/assets/result.png" alt="Resume Result"/>
 
 ### Resume View
 The resume view page displays the generated resume in a clean, professional format, ready for download.
 
-<img src="https://github.com/AnalyticAce/MyResumo/blob/main/.github/assets/resume_view.png" alt="Resume View"/>
-
-<img src="https://github.com/AnalyticAce/MyResumo/blob/main/.github/assets/resume_view2.png" alt="Resume View"/>
 
 </div>
 
